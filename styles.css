@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #000;
+}
+
+.invitacion {
+  background-image: url('fonde.png'); /* Usa la imagen que subiste */
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center top;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 300px; /* Ajusta según la posición de la princesa */
+  box-sizing: border-box;
+}
+
+.contenido {
+  width: 80%;
+  max-width: 600px;
+  text-align: center;
+  color: #4b2e12; /* Marrón oscuro para buen contraste */
+  font-family: 'Great Vibes', cursive;
+  background-color: rgba(255, 255, 255, 0); /* Fondo transparente */
+}
+
+.contenido h1 {
+  font-size: 2.5rem;
+  margin: 0.5rem 0;
+}
+
+.contenido h2 {
+  font-size: 4rem;
+  margin: 0.3rem 0;
+  color: #3C8C52; /* Verde princesa */
+}
+
+.contenido p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.boton-ingresar {
+  margin-top: 22rem; /* MÁS ABAJO */
+  padding: 0.9rem 2.8rem;
+  font-size: 1.5rem;
+  font-family: 'Great Vibes', cursive;
+  color: #fefefe;
+  background: linear-gradient(135deg, #a58c65, #816745); /* Dorado oscuro */
+  border: 2px solid #5a3e1b;
+  border-radius: 40px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+  transition: all 0.4s ease;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* EFECTOS AL PASAR EL MOUSE */
+.boton-ingresar:hover {
+  transform: scale(1.08);
+  background: linear-gradient(135deg, #c2a77c, #a58c65);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+  color: #fffbe6;
+}
+
+
+.seccion-textura {
+  height: 100vh; /* Mismo alto que el pergamino */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #bfc4b1; /* Color muy similar al de fondo de la imagen */
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+}
+
+.img-textura {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+
+
+
+
+.seccion-cuenta-verde {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background-image: url('im1.jpeg');
+  background-size: contain; /* Muestra la imagen sin distorsión */
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-color: #bfc4b1; /* Color de fondo igual a la imagen */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Recuadro inicial oculto y a la izquierda */
+.contenido-cuenta {
+  background-color: #ffffff;
+  padding: 1.2rem 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  width: 90%;
+  max-width: 300px;
+  margin: 0 auto;
+  transform: translateX(-100px); /* 🔄 parte desde la izquierda */
+  opacity: 0;
+  transition: all 0.8s ease;
+  position: relative;
+  top: -30px; /* 🔼 lo sube visualmente */
+}
+
+/* Cuando entra en pantalla */
+.contenido-cuenta.mostrar {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+.contenido-cuenta h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.8rem; /* 🔽 Letra más pequeña */
+  color: #5a3e1b;
+  margin-bottom: 1.2rem;
+}
+
+.reloj {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.reloj div {
+  background: #f9f5f1;
+  padding: 0.6rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  min-width: 55px;
+  flex: 1 1 55px;
+}
+
+.reloj span {
+  font-size: 1.4rem; /* 🔽 Números más pequeños */
+  color: #5a3e1b;
+  font-weight: bold;
+}
+
+.reloj small {
+  font-size: 0.75rem; /* 🔽 Texto más pequeño */
+  margin-top: 0.2rem;
+}
+
+.contenido-cuenta.mostrar {
+  opacity: 1;
+  transform: translateX(0) translateY(-30px); /* Vuelve al centro */
+}
